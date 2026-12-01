@@ -26,3 +26,5 @@ A prefeitura de Amparo precisa realizar o Monitoramento de pontos de descarte ir
 ![print](./Captura_de_tela_26-11-26_130518.png)
 ![print](./Captura_de_tela_26-11-26_130518.png)
 
+## Diagrama:
+![diagrama](./der_residuos.png)
